@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>Harmonia entre produção e meio ambiente</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre o Projeto</a>
+        <a href="#narrativa">Nossa História</a>
+        <a href="#interativo">Participe</a>
+    </nav>
+
+    <main class="container">
+        <section id="sobre" class="section">
+            <h2>Sobre o Site</h2>
+            <p>Bem-vindo ao nosso portal! Este site foi desenvolvido para conscientizar sobre a importância da sustentabilidade no agronegócio. Aqui você encontrará uma narrativa sobre como pequenos produtores estão transformando o campo com técnicas ecológicas e poderá deixar sua própria ideia em nossa seção interativa.</p>
+        </section>
+
+        <section id="narrativa" class="section card">
+            <h2>Narrativa: O Renascer do Campo</h2>
+            <p>Imagine uma fazenda onde a tecnologia trabalha lado a lado com a floresta. Em nossa história, acompanhamos a transição de uma lavoura tradicional para o sistema de <strong>ILPF (Integração Lavoura-Pecuária-Floresta)</strong>. Essa técnica não só recupera o solo cansado, mas também capta carbono da atmosfera, protege as fontes de água e garante uma produção rica e contínua sem desmatar.</p>
+            <p>O futuro do agro não está em expandir áreas a qualquer custo, mas em produzir com inteligência e respeito à biodiversidade.</p>
+        </section>
+
+        <section id="interativo" class="section">
+            <h2>Espaço Interativo: Sua Ideia Sustentável</h2>
+            <p>O que você faz no seu dia a dia ou o que acha que as grandes fazendas deveriam fazer para proteger o planeta? Compartilhe conosco!</p>
+            
+            <form id="form-sustentavel">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="ideia">Sua Sugestão / Ideia:</label>
+                <textarea id="ideia" rows="4" placeholder="Escreva aqui sua ideia para um agro mais verde..." required></textarea>
+
+                <button type="button" onclick="enviarIdeia()">Enviar Sugestão</button>
+            </form>
+
+            <div id="mensagem-sucesso" style="display: none; margin-top: 15px; color: #2e7d32; font-weight: bold;">
+                Obrigado por participar! Sua sugestão foi registrada com sucesso (simulação).
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Projeto Escolar | 1ª Série do Ensino Médio</p>
+    </footer>
+
+    <script>
+        function enviarIdeia() {
+            const nome = document.getElementById('nome').value;
+            const ideia = document.getElementById('ideia').value;
+
+            if(nome && ideia) {
+                document.getElementById('mensagem-sucesso').style.display = 'block';
+                document.getElementById('form-sustentavel').reset();
+            } else {
+                alert('Por favor, preencha todos os campos!');
+            }
+        }
+    </script>
+</body>
+</html>
